@@ -1,4 +1,8 @@
 # Enterprise-Diffusion-Multimodal-AI-Engineering
+
+[![CI](https://github.com/karitselmuthu/Enterprise-Diffusion-Multimodal-AI-Engineering/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise-Diffusion-Multimodal-AI-Engineering/actions/workflows/ci.yml)
+
+
 An enterprise-oriented AI engineering platform exploring diffusion language models, masked and iterative generation, multimodal document intelligence, vision-language architectures, model evaluation, and inference performance through modular implementations and reproducible experiments.
 # Project overview
   Attribute	Recommendation
