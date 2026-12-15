@@ -1,4 +1,5 @@
 # Enterprise-Diffusion-Multimodal-AI-Engineering
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Enterprise-Diffusion-Multimodal-AI-Engineering?style=flat-square)](https://github.com/karitselmuthu/Enterprise-Diffusion-Multimodal-AI-Engineering/languages)
 
 [![CI](https://github.com/karitselmuthu/Enterprise-Diffusion-Multimodal-AI-Engineering/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise-Diffusion-Multimodal-AI-Engineering/actions/workflows/ci.yml)
 
