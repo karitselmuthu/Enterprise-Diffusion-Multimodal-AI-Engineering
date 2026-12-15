@@ -1,5 +1,5 @@
 # Enterprise-Diffusion-Multimodal-AI-Engineering
-[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Enterprise-Diffusion-Multimodal-AI-Engineering?style=flat-square)](https://github.com/karitselmuthu/Enterprise-Diffusion-Multimodal-AI-Engineering/languages)
+**Languages:** [![Python 99.7%](https://img.shields.io/badge/Python-99.7%25-3776AB?style=flat-square)](https://github.com/karitselmuthu/Enterprise-Diffusion-Multimodal-AI-Engineering/languages) [![Dockerfile 0.3%](https://img.shields.io/badge/Dockerfile-0.3%25-2496ED?style=flat-square)](https://github.com/karitselmuthu/Enterprise-Diffusion-Multimodal-AI-Engineering/languages)
 
 [![CI](https://github.com/karitselmuthu/Enterprise-Diffusion-Multimodal-AI-Engineering/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise-Diffusion-Multimodal-AI-Engineering/actions/workflows/ci.yml)
 
